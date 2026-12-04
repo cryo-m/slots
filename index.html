@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Лабораторна робота 10</title>
+</head>
+<body>
+<main class="layout">
+    <aside class="paytable">
+        <h2>🏆 ТАБЛИЦЯ ВИПЛАТ</h2>
+        <div class="pay-row jackpot"><span>7️⃣ 7️⃣ 7️⃣</span><span class="pay-mult">x30</span></div>
+        <div class="pay-row"><span>💎 💎 💎</span><span class="pay-mult">x10</span></div>
+        <div class="pay-row"><span>🔔 🔔 🔔</span><span class="pay-mult">x8</span></div>
+        <div class="pay-row"><span>🍇 🍇 🍇</span><span class="pay-mult">x6</span></div>
+        <div class="pay-row"><span>🍊 🍊 🍊</span><span class="pay-mult">x5</span></div>
+        <div class="pay-row"><span>🍋 🍋 🍋</span><span class="pay-mult">x3</span></div>
+        <div class="pay-row"><span>🍒 🍒 🍒</span><span class="pay-mult">x2</span></div>
+    </aside>
+
+    <section class="machine-wrapper">
+        <div class="cabinet">
+            <div class="header-sign">
+                <h1>★ GOLDEN SPIN 777 ★</h1>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-box">
+                    <div class="stat-label">Баланс</div>
+                    <div class="stat-val" id="balance">1000</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Ставка</div>
+                    <div class="stat-val" id="bet-display">25</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Виграш</div>
+                    <div class="stat-val win" id="last-win">0</div>
+                </div>
+            </div>
+
+            <div class="reels-viewport">
+                <div class="reel-col" id="reel-0"></div>
+                <div class="reel-col" id="reel-1"></div>
+                <div class="reel-col" id="reel-2"></div>
+            </div>
+
+            <div class="bet-row">
+                <button class="bet-btn" data-bet="10" onclick="setBet(10)">10</button>
+                <button class="bet-btn active" data-bet="25" onclick="setBet(25)">25</button>
+                <button class="bet-btn" data-bet="50" onclick="setBet(50)">50</button>
+                <button class="bet-btn" data-bet="100" onclick="setBet(100)">100</button>
+            </div>
+
+            <button class="spin-btn" id="spin-btn" onclick="spin()">🎰 КРУТИТИ</button>
+        </div>
+    </section>
+</main>
+</body>
+</html>
